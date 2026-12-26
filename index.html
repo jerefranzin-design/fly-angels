@@ -18,8 +18,11 @@
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
+<header class="bx"><div class="bx__in"><a class="bx__l" href="#" aria-label="Fly Angels, voltar ao topo"><svg fill="currentColor" viewBox="40 56 294 154" aria-hidden="true"><path fill="#fff" d="M184.75 107.95H189.13L190 141.22V207.2H183.95V141.22Z"/><g class="ouro"><path pathLength="1" stroke-width="4.30" d="M201.88 140.25C205.12 119.11 217.27 102.99 240.77 101.57C249.75 100.28 255.88 101.51 270.28 99.11C285.1 96.77 313.24 84 327.63 61.75C320.37 74.12 325.88 94.75 316 108C311.24 115 302.24 119.64 294.37 120.92"/><path pathLength="1" stroke-width="5.35" d="M262 155.5C273.37 158.75 286.63 155 294.75 139.75"/><path pathLength="1" stroke-width="4.38" d="M249.13 186.33C257.51 189.87 272.87 186 277.7 175"/><g transform="matrix(-1 0 0 1 374 0)"><path pathLength="1" stroke-width="4.30" d="M201.88 140.25C205.12 119.11 217.27 102.99 240.77 101.57C249.75 100.28 255.88 101.51 270.28 99.11C285.1 96.77 313.24 84 327.63 61.75C320.37 74.12 325.88 94.75 316 108C311.24 115 302.24 119.64 294.37 120.92"/><path pathLength="1" stroke-width="5.35" d="M262 155.5C273.37 158.75 286.63 155 294.75 139.75"/><path pathLength="1" stroke-width="4.38" d="M249.13 186.33C257.51 189.87 272.87 186 277.7 175"/></g></g></svg></a><nav aria-label="Principal"><a href="#aulas">As aulas</a><a href="#itu">Itu</a><a href="#sorocaba">Sorocaba</a><a href="#horarios">Horários</a></nav><a class="bx__b" data-zap="Olá! Vi o site da Fly Angels e quero dançar. Como faço para agendar uma aula?"  href="#">Quero dançar</a><button class="bx__h" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="bx-menu"><i></i><i></i></button></div></header>
+<div class="bx__m" id="bx-menu" hidden><nav aria-label="Menu"><a href="#aulas">As aulas</a><a href="#itu">Itu</a><a href="#sorocaba">Sorocaba</a><a href="#horarios">Horários</a></nav><a class="bx__b" data-zap="Olá! Vi o site da Fly Angels e quero dançar. Como faço para agendar uma aula?"  href="#">Quero dançar</a></div>
+
 <header class="topo" id="inicio">
- <nav aria-label="Seções"><span><a href="#voar">Voar</a><a href="#horarios">Horários</a></span><span><a href="#itu">Itu</a><a href="#sorocaba">Sorocaba</a></span></nav>
+ <nav aria-label="Seções"><span><a href="#horarios">Horários</a></span><span><a href="#itu">Itu</a><a href="#sorocaba">Sorocaba</a></span></nav>
  <h1><svg id="logo" viewBox="94 56 238 314" role="img" aria-label="Fly Angels">
 <path id="voo" class="ouro" pathLength="1" stroke-width="3" d="M301 290C318 262 346 238 330 212C310 180 206 196 202 141"/>
 <path id="barra" d="M184.75 107.95H189.13L190 141.22V207.2H183.95V141.22Z"/><g id="fly"><path d="M150.95 215H169.95V220.83H157.88V237.62H169.95V244H157.88V267H150.95Z"/><path d="M183.83 215H190.8V259.88H203.95V266H183.83Z"/><path d="M213.95 215H219.87L227.5 238.13L233.62 215H240.45L230.95 245.5V266H224V245.5Z"/></g>
@@ -70,34 +73,22 @@ setTimeout(function(){setInterval(asaBate,7000);$("logo").addEventListener("poin
  </ul>
 </section>
 
-<section class="voar" id="voar">
- <div class="lado">
-  <h2>Falta uma asa.</h2>
-  <p id="ajuda" aria-live="polite">Na logo só tem uma. Toque na barra para abrir a outra e continue batendo até chegar lá em cima.</p>
-  <div class="cidades" role="group" aria-label="Escolha a cidade"><button type="button" data-cidade="Itu">Itu</button><button type="button" data-cidade="Sorocaba">Sorocaba</button></div>
-  <a class="bt claro" id="bt-voo">Quero voar em Itu</a>
- </div>
- <button type="button" class="palco" id="palco" aria-label="Bater as asas">
-  <span class="mastro"></span>
-  <span class="nivel n1">you</span><span class="nivel n2">can</span><span class="nivel n3">fly</span>
-  <svg id="par" viewBox="40 40 294 170" aria-hidden="true"><g class="ouro"><g id="dir"><path pathLength="1" stroke-width="4.30" d="M201.88 140.25C205.12 119.11 217.27 102.99 240.77 101.57C249.75 100.28 255.88 101.51 270.28 99.11C285.1 96.77 313.24 84 327.63 61.75C320.37 74.12 325.88 94.75 316 108C311.24 115 302.24 119.64 294.37 120.92"/><path pathLength="1" stroke-width="5.35" d="M262 155.5C273.37 158.75 286.63 155 294.75 139.75"/><path pathLength="1" stroke-width="4.38" d="M249.13 186.33C257.51 189.87 272.87 186 277.7 175"/></g><g id="esq"><path pathLength="1" stroke-width="4.30" d="M201.88 140.25C205.12 119.11 217.27 102.99 240.77 101.57C249.75 100.28 255.88 101.51 270.28 99.11C285.1 96.77 313.24 84 327.63 61.75C320.37 74.12 325.88 94.75 316 108C311.24 115 302.24 119.64 294.37 120.92"/><path pathLength="1" stroke-width="5.35" d="M262 155.5C273.37 158.75 286.63 155 294.75 139.75"/><path pathLength="1" stroke-width="4.38" d="M249.13 186.33C257.51 189.87 272.87 186 277.7 175"/></g></g></svg>
-  <span class="dica" id="dica">Toque para abrir</span>
- </button>
-</section>
-
+<section class="oq" id="aulas"><div class="oq__w"><div class="oq__h"><h2>Pole dance em duas cidades.</h2><p>As aulas são com agendamento, em Itu e em Sorocaba.</p></div>
+<ul class="oq__g"><li><span class="oq__n" aria-hidden="true">01</span><div><h3>Pole dance</h3><p>Giros, subidas e figuras na barra.</p></div></li><li><span class="oq__n" aria-hidden="true">02</span><div><h3>Flexibilidade</h3><p>Para alongar e ganhar amplitude nos movimentos.</p></div></li><li><span class="oq__n" aria-hidden="true">03</span><div><h3>Em Itu</h3><p>Segunda, terça e quarta, na Vila Nova.</p></div></li><li><span class="oq__n" aria-hidden="true">04</span><div><h3>Em Sorocaba</h3><p>De segunda a sábado, na Vila Assis.</p></div></li></ul>
+<a class="bt claro" data-zap="Olá! Vi o site da Fly Angels e quero dançar. Como faço para agendar uma aula?">Quero dançar</a></div></section>
 <section class="casas">
  <h2 class="sobe">Está escrito na parede.</h2>
  <article id="itu">
-  <figure class="corte"><img src="img/itu-recepcao.webp" width="639" height="409" alt="Recepção com poltronas cor-de-rosa e a frase You can fly pintada na parede" loading="lazy"></figure>
+  <figure class="corte"><img src="img/itu-recepcao.webp" width="639" height="undefined" alt="Recepção com poltronas cor-de-rosa e a frase You can fly pintada na parede" loading="lazy"></figure>
   <div class="txt"><h3>Itu</h3><p class="cita">“You can fly.”</p><p>R. Joaquim Bernardes Borges, 745<br>Vila Nova, CEP 13300-025</p><p>Vestiário, toalhas e Wi-Fi.</p>
   <p class="links"><a href="https://www.google.com/maps/search/?api=1&query=R.+Joaquim+Bernardes+Borges+745+Vila+Nova+Itu+SP" target="_blank" rel="noopener">Como chegar</a><a data-zap="Olá! Vi o site da Fly Angels e quero agendar uma aula em Itu.">Agendar em Itu</a></p></div>
-  <figure class="corte"><img src="img/itu-sala.webp" width="639" height="368" alt="Sala de Itu com barras, espelho e luzes lilases" loading="lazy"></figure>
+  <figure class="corte"><img src="img/itu-sala.webp" width="639" height="undefined" alt="Sala de Itu com barras, espelho e luzes lilases" loading="lazy"></figure>
  </article>
  <article id="sorocaba" class="vira">
-  <figure class="corte"><img src="img/sorocaba-parede.webp" width="639" height="353" alt="Sala de Sorocaba com barras e frases pintadas nas paredes" loading="lazy"></figure>
+  <figure class="corte"><img src="img/sorocaba-parede.webp" width="639" height="undefined" alt="Sala de Sorocaba com barras e frases pintadas nas paredes" loading="lazy"></figure>
   <div class="txt"><h3>Sorocaba</h3><p class="cita">“Não deixe que o medo de cair te impeça de voar.”</p><p>R. Cervantes, 125<br>Vila Assis, CEP 18025-174</p><p>Vestiário e armários.</p>
   <p class="links"><a href="https://www.google.com/maps/search/?api=1&query=R.+Cervantes+125+Vila+Assis+Sorocaba+SP" target="_blank" rel="noopener">Como chegar</a><a data-zap="Olá! Vi o site da Fly Angels e quero agendar uma aula em Sorocaba.">Agendar em Sorocaba</a></p></div>
-  <figure class="corte"><img src="img/sorocaba-sala.webp" width="639" height="353" alt="Sala de Sorocaba vista de comprido, com barras de um lado e espelhos do outro" loading="lazy"></figure>
+  <figure class="corte"><img src="img/sorocaba-sala.webp" width="639" height="undefined" alt="Sala de Sorocaba vista de comprido, com barras de um lado e espelhos do outro" loading="lazy"></figure>
  </article>
 </section>
 
